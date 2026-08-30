@@ -1,0 +1,15 @@
+{
+    "condition": "entity_properties",
+    "entity": "this",
+    "predicate": {
+        "equipment": {
+            "offhand": {
+                "predicates": {
+                    "custom_data": {
+                        "item_type": "azure_controller"
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "type": "crafting_shaped",
+    "pattern": [
+        "#@#",
+        "#$#",
+        "#X#"
+    ],
+    "key": {
+        "#": "iron_nugget",
+        "@": "redstone",
+        "$": "heart_of_the_sea",
+        "X": "comparator"
+    },
+    "category": "misc",
+    "result": {
+        "id": "clock",
+        "components": {
+            "item_name": "Azure Controller",
+            "item_model": "heart_of_the_sea",
+            "custom_data": {
+                "item_type": "azure_controller"
+            }
+        },
+        "count": 1
+    }
+}

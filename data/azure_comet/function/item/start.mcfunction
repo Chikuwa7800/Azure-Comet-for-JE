@@ -1,0 +1,2 @@
+execute if score @s az.cooldown matches ..0 unless predicate azure_comet:has_azure_controller_offhand run function azure_comet:azure_core/start
+execute if score @s az.cooldown matches ..0 if predicate azure_comet:has_azure_controller_offhand anchored eyes positioned ^ ^ ^0.1 run function azure_comet:item/controlled

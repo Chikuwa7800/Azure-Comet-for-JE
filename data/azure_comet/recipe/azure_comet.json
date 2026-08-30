@@ -1,0 +1,28 @@
+{
+    "type": "crafting_shaped",
+    "pattern": [
+        "X@Z",
+        "Y$Y",
+        "Z#X"
+    ],
+    "key": {
+        "X": "echo_shard",
+        "Y": "lapis_lazuli",
+        "Z": "diamond",
+        "@": "heart_of_the_sea",
+        "$": "book",
+        "#": "nether_star"
+    },
+    "category": "misc",
+    "result": {
+        "id": "clock",
+        "components": {
+            "item_name": "Azure Comet",
+            "item_model": "enchanted_book",
+            "custom_data": {
+                "item_type": "azure_comet"
+            }
+        },
+        "count": 1
+    }
+}

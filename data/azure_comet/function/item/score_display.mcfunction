@@ -1,0 +1,2 @@
+execute if score @s az.cooldown matches ..0 run return run title @s actionbar [{"text":"￤発動可能￤",bold:true,color:aqua}]
+title @s actionbar [{"text":"Cooldown ",color:aqua},{"text":" : ",color:white},{"score":{"name":"@s","objective":"az.cooldown"}},{"text":"tick",color:gray}]
